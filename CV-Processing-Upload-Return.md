@@ -4,6 +4,19 @@ I think you know but this is a HTTP API so you will need to have a JSON parser a
 ## Uploading
 The end point for uploading is : "/upload" or "/upload_raw", the upload_raw must be use ONLY for raw HTML form response, the "/upload" method with JSON payload is highly prefered
 
+To upload a CV to process you must respect the JSON syntax, however if your langage is object oriented i suggest you to use an help like GSON in Java to parse a object CV into JSON.
+If you cant this is the construction : 
+{
+"imageid":1 or 2,( more in the future )
+"name":"Some Name",
+"scc":"Some SCC",
+"currentAssignment":"USS SV",
+"currentRank":"ADM",
+"currentPosition":"CSO",
+"currentSection":"Science",
+"text":"text\nseparated\nby\n";
+}
+
 ## Return
 My API return JSON.
  If the CV is succefully process, you will receive a JSON with this form : 
