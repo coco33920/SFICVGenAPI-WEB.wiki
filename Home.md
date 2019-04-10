@@ -4,4 +4,4 @@ Hey, welcome, here i will expose to you how to create a simple SDK to use SFICVG
 If you create a SDK contact me i will pin it in the README.md.
 
 Long live and prosper
-Colin.
+
