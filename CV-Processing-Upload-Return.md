@@ -31,8 +31,8 @@ If you cant this is the construction :
 
 ## Return
 My API return JSON.
- If the CV is succefully process, you will receive a JSON with this form : 
-{"pdfDownload":"http://cv.nwa2coco.fr/file/:uuid/downloadPdf","pngDownload":"","message":"Your CV is succefully uploaded","id":300}.
+ If the CV is successfully process, you will receive a JSON with this form : 
+{"pdfDownload":"http://cv.nwa2coco.fr/file/:uuid/downloadPdf","pngDownload":"","message":"Your CV is successfully uploaded","id":300}.
 
  If the processing had encounter an error, the JSON is a generic error : 
 {"message":"Error occured with downloading","id":500}
