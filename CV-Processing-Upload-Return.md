@@ -8,6 +8,7 @@ To upload a CV to process you must respect the JSON syntax, however if your lang
 
 
 If you cant this is the construction : 
+
 {
 "imageid":1 or 2,( more in the future )
 "name":"Some Name",
@@ -17,6 +18,7 @@ If you cant this is the construction :
 "currentPosition":"CSO",
 "currentSection":"Science",
 "text":"text\nseparated\nby\n";
+
 }
 
 ## Return
